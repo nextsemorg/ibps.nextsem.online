@@ -270,24 +270,49 @@ export default function GovtPortalClient() {
               PDF Storage: nextsem.ca@gmail.com Google Drive (Rule #9)
             </div>
             <p className="text-sm sm:text-base font-bold">
-              IBPS PO, Clerk, RRB, SBI aur RBI ke Syllabus, Notifications aur PYQ PDFs ko **`nextsem.ca@gmail.com`** Google Drive par upload karein (`Anyone with link → Viewer`), phir{" "}
+              IBPS PO, Clerk, RRB, SBI aur RBI ke Syllabus, Notifications aur PYQ PDFs{" "}
+              <a
+                href="https://drive.google.com/drive/folders/1d9qr7Vh0mjrb03Wnv4W8-G11Wr81renI"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline font-black"
+                style={{ color: "var(--g-accent)" }}
+              >
+                IBPS_by_NextSem
+              </a>{" "}
+              (`nextsem.ca@gmail.com`) Google Drive par organized hain (`Anyone with link → Viewer`). Naya link{" "}
               <strong>+ Add PDF Link</strong> se yahan jodein!
             </p>
           </div>
-          {customItems.length > 0 && (
-            <button
-              type="button"
-              onClick={handleCopyJson}
-              className="min-h-[44px] px-4 py-2 rounded-xl border text-xs sm:text-sm font-bold inline-flex items-center gap-2 shrink-0 cursor-pointer"
+          <div className="flex flex-wrap items-center gap-2 shrink-0">
+            <a
+              href="https://drive.google.com/drive/folders/1d9qr7Vh0mjrb03Wnv4W8-G11Wr81renI"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="min-h-[44px] px-4 py-2 rounded-xl border text-xs sm:text-sm font-bold inline-flex items-center gap-2"
               style={{
                 backgroundColor: "var(--g-card)",
                 borderColor: "var(--g-border)",
               }}
             >
-              <Copy className="w-4 h-4" />
-              <span>{copiedJson ? "Copied JSON!" : `Export ${customItems.length} Added Items`}</span>
-            </button>
-          )}
+              <ExternalLink className="w-4 h-4" />
+              <span>Open IBPS Drive</span>
+            </a>
+            {customItems.length > 0 && (
+              <button
+                type="button"
+                onClick={handleCopyJson}
+                className="min-h-[44px] px-4 py-2 rounded-xl border text-xs sm:text-sm font-bold inline-flex items-center gap-2 shrink-0 cursor-pointer"
+                style={{
+                  backgroundColor: "var(--g-card)",
+                  borderColor: "var(--g-border)",
+                }}
+              >
+                <Copy className="w-4 h-4" />
+                <span>{copiedJson ? "Copied JSON!" : `Export ${customItems.length} Added Items`}</span>
+              </button>
+            )}
+          </div>
         </section>
 
         {/* Search & Filters */}
